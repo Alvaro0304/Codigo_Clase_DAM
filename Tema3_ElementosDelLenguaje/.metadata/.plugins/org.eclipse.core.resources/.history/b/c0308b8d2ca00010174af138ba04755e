@@ -1,0 +1,23 @@
+package relacion;
+
+import java.util.Scanner;
+
+public class Relacion3_2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Total de personas en el grupo, cuantas mujeres y cuantos hombre
+		
+		Scanner s = new Scanner(System.in);
+	
+		
+		System.out.print("Introduce 1ªcalificacion ");
+		int hombres= s.nextint();
+		System.out.print("Introduce 2ªcalificacion ");
+		int mujeres= s.nextDouble();
+		
+		
+	}
+
+}

@@ -1,0 +1,17 @@
+package relacion;
+
+public class Ejercicio3Nivel2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Calcula el AREA y el PERIMETRO de un cuadrado de lado5metros
+		//Imprimir resultado
+		
+		
+		
+		
+		
+	}
+
+}

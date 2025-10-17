@@ -1,0 +1,30 @@
+package relacion;
+
+import java.util.Scanner;
+
+public class Relacion3_5 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Sueldo_fijo, +5%Ventas, 1Euro/Km 60Euros/desplazamiento
+		//-150 Euros	Sueldo-18%
+		
+		Scanner s = new Scanner(System.in);
+		
+		
+		System.out.print("Introduce sueldo fijo");
+		double sueldo= s.nextDouble();
+		System.out.print("Introduce importes ventas");
+		double ventas= s.nextDouble();
+		System.out.print("Introduce kilómetros");
+		double km= s.nextDouble();
+		System.out.print("Días de desplazamiento");
+		double dias= s.nextDouble();
+		
+		
+		
+		s.close();
+	}
+
+}

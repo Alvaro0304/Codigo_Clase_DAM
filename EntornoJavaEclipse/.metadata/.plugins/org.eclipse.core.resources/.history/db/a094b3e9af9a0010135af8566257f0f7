@@ -1,0 +1,25 @@
+package carpetaSaludo;
+
+public class HorarioClase {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.out.println("----------------------------------------------------------------------------------------------------");
+		System.out.println("|   HORA     |      LUNES     |     MARTES     |    MIERCOLES   |     JUEVES     |     VIERNES     |");
+		System.out.println("----------------------------------------------------------------------------------------------------");
+		System.out.printf("%-1s   %-1s   %-1s   %-1s   %-1s   %-1s\n",  "08:30/09:30  |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION  |");
+		System.out.printf("%-1s   %-1s   %-1s   %-1s   %-1s   %-1s\n",  "09:30/10:30  |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION  |");
+		System.out.printf("%-1s   %-1s   %-1s   %-1s   %-1s   %-1s\n",  "10:30/11:30  |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION  |");		
+		System.out.println("----------------------------------------------------------------------------------------------------");
+		System.out.printf("%-1s   %44s   %36s\n",  "11:30/12:00  |", "\033[31m   RECREO \033[31m    ", "|");
+		System.out.println("----------------------------------------------------------------------------------------------------");
+		System.out.printf("%-1s   %-1s   %-1s   %-1s   %-1s   %-1s\n",  "12:00/13:00  |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION  |");		
+		System.out.printf("%-1s   %-1s   %-1s   %-1s   %-1s   %-1s\n",  "13:00/14:00  |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION  |");
+		System.out.printf("%-1s   %-1s   %-1s   %-1s   %-1s   %-1s\n",  "14:00/15:00  |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION |", "PROGRAMACION  |");
+		System.out.println("----------------------------------------------------------------------------------------------------");
+		System.out.print("\033[31m   rojo \033[39;49m");
+		
+	}
+	
+
+}

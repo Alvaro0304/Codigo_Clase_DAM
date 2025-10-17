@@ -1,0 +1,23 @@
+package relacion;
+
+import java.util.Scanner;
+
+public class Relacion4_3 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		Scanner s = new Scanner(System.in);
+		
+
+		System.out.print("Introduce cantidad de pesetas");
+		double euros =s.nextDouble();
+		
+		double pesetas =(euros*500)/3;
+		
+		System.out.println(euros+" euros son "+pesetas+" pesetas");
+		
+		
+	}
+
+}

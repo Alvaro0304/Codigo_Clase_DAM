@@ -1,0 +1,12 @@
+package carpetaSaludo;
+
+public class SalidaFormateada {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.out.println("  Artículo    Precio/caja  Nºcajas");
+		System.out.println("----------------------------------");
+		System.out.printf("");
+	}
+
+}
